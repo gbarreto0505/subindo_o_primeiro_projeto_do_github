@@ -1,0 +1,154 @@
+//Alterando o codigo
+
+using System;
+using System.Runtime.CompilerServices;
+using System.Threading;
+
+class Program
+{
+    public static void Main(string[] args)
+
+    {
+        Console.WriteLine("---- Sistema de Leitura inicializado ----");
+        Console.WriteLine(" ");
+        Thread.Sleep(1000);
+
+
+        Console.WriteLine("Digite sua idade:");
+        int numero1 = int.Parse(Console.ReadLine());
+        Console.WriteLine(" ");
+        Thread.Sleep(1000);
+
+
+        if (numero1 >= 18)
+        {
+            Console.WriteLine(" Você é maior de idade ");
+        }
+
+        else if (numero1 < 18)
+        {
+            Console.WriteLine(" Voce é menor de idade");
+        }
+
+         
+   // Atividade 2
+
+int soma = 0;
+
+while (true) {
+
+Console.WriteLine("Digite um número para fazer a soma (ou 0 para encerrar)");
+int numero = int.Parse(Console.ReadLine());
+
+if (numero == 0)
+        {
+            break;
+        }
+
+soma += numero;
+
+Console.WriteLine($" O resultado da Soma é: {soma}");
+}
+
+
+
+
+// Atividade 3
+
+Console.WriteLine("---- Sistema de Leitura inicializado ----");
+        Console.WriteLine(" ");
+        Thread.Sleep(1000);
+
+
+        Console.WriteLine(" Digite um número para ver a taboada:");
+        int numeroI = int.Parse(Console.ReadLine());
+        Console.WriteLine(" ");
+        Thread.Sleep(1000);
+
+        Console.WriteLine($" Tabuada do número: {numeroI}");
+        Console.WriteLine(" ");
+        Thread.Sleep(1000);
+
+        for (int i = 1; i <= 10; i++)
+        {
+  
+         int resultado = numeroI * i;
+
+         Console.WriteLine($" {numeroI} x {i} = {resultado}");
+            Console.WriteLine(" ");
+            Thread.Sleep(1000);
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
